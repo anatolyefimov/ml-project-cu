@@ -1,0 +1,10 @@
+studio,change_group,count,sum,mean
+debut,added_by_text_model,281,128,0.4555160142348754
+debut,both,577,416,0.7209705372616985
+debut,neither,9620,1637,0.17016632016632016
+debut,only_catboost,304,146,0.48026315789473684
+returning,added_by_text_model,284,177,0.6232394366197183
+returning,both,666,536,0.8048048048048048
+returning,neither,6043,1348,0.22306801257653483
+returning,only_catboost,261,168,0.6436781609195402
+unknown,neither,38,1,0.02631578947368421
