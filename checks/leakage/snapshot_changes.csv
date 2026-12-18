@@ -1,0 +1,4 @@
+sample,matched,different_dates,stable_dates,changed_label_on_common_rows,up,down,more_reviews,less_reviews,crossed_fixed_cutoff,language_set,language_count,genres,modes,platforms
+train_dec23,70051,1611,68440,3668,1734,1934,48333,2255,4117,7580,4073,8432,857,1287
+train_apr25,71061,1613,69448,3913,1841,2072,49027,2257,4265,7717,4178,8562,875,1333
+test_apr25,18046,1254,16792,2951,1309,1642,10441,57,2088,2031,1537,1972,243,418
